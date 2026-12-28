@@ -5,17 +5,17 @@
         "name": "MINIMAX",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 259.0,
+        "price": 218.8,
         "lego": [
-            "gray",
             "red",
             "gray",
             "gray",
-            "red"
+            "red",
+            "gray"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "7.47%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-15.52%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "AI 新貴 (100/2513/3317)",
@@ -23,17 +23,17 @@
         "name": "智譜 AI",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 470.6,
+        "price": 379.0,
         "lego": [
             "red",
-            "red",
             "gray",
             "gray",
-            "gray"
+            "gray",
+            "blue"
         ],
         "pattern": "觀察中",
-        "change": "3.98%",
-        "update": "2026-12-25 15:00"
+        "change": "-19.46%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "AI 新貴 (100/2513/3317)",
@@ -41,17 +41,17 @@
         "name": "迅策科技",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 53.65,
+        "price": 42.88,
         "lego": [
-            "gray",
             "red",
             "gray",
             "gray",
-            "gray"
+            "gray",
+            "blue"
         ],
         "pattern": "觀察中",
-        "change": "-1.83%",
-        "update": "2026-12-25 15:00"
+        "change": "-20.07%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "科技龍頭與平台",
@@ -59,17 +59,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 25.22,
+        "price": 23.9,
         "lego": [
             "gray",
             "gray",
             "gray",
             "gray",
-            "gray"
+            "blue"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "2.11%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-5.23%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "科技龍頭與平台",
@@ -77,17 +77,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 71.4,
+        "price": 69.7,
         "lego": [
             "gray",
             "gray",
-            "gray",
             "red",
+            "gray",
             "gray"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "0.63%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-2.38%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "科技龍頭與平台",
@@ -95,17 +95,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 358.8,
+        "price": 349.8,
         "lego": [
             "gray",
             "gray",
-            "gray",
             "red",
+            "gray",
             "gray"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "-0.5%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-2.51%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "科技龍頭與平台",
@@ -113,7 +113,7 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 83.65,
+        "price": 81.2,
         "lego": [
             "gray",
             "gray",
@@ -121,9 +121,9 @@
             "gray",
             "gray"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "-0.24%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-2.93%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "汽車與鋰電板塊",
@@ -131,7 +131,7 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 57.0,
+        "price": 54.8,
         "lego": [
             "gray",
             "gray",
@@ -139,9 +139,9 @@
             "gray",
             "gray"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "0.8%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-3.86%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "汽車與鋰電板塊",
@@ -149,17 +149,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 19.9,
+        "price": 19.4,
         "lego": [
             "gray",
             "gray",
             "gray",
             "gray",
-            "gray"
+            "blue"
         ],
         "pattern": "觀察中",
-        "change": "-0.35%",
-        "update": "2026-12-25 15:00"
+        "change": "-2.51%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "汽車與鋰電板塊",
@@ -167,17 +167,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 48.76,
+        "price": 46.76,
         "lego": [
             "gray",
+            "red",
+            "red",
             "gray",
-            "red",
-            "red",
             "gray"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "0.99%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-4.1%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "新能源與電力",
@@ -185,17 +185,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 9.34,
+        "price": 9.09,
         "lego": [
             "gray",
             "gray",
             "gray",
             "gray",
-            "gray"
+            "blue"
         ],
-        "pattern": "✈️ 飛機起飛",
-        "change": "0.65%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-2.68%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "新能源與電力",
@@ -203,17 +203,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 6.545,
+        "price": 6.37,
         "lego": [
             "gray",
             "gray",
-            "gray",
             "blue",
-            "gray"
+            "gray",
+            "blue"
         ],
         "pattern": "觀察中",
-        "change": "0.38%",
-        "update": "2026-12-25 15:00"
+        "change": "-2.67%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "黃金與商品避險",
@@ -221,17 +221,17 @@
         "name": "",
         "flow": "流向計算中",
         "vol": "N/A",
-        "price": 2610.0,
+        "price": 2584.0,
         "lego": [
             "gray",
-            "gray",
             "blue",
+            "gray",
             "gray",
             "gray"
         ],
         "pattern": "觀察中",
-        "change": "0.69%",
-        "update": "2026-12-25 15:00"
+        "change": "-1.0%",
+        "update": "2026-12-28 07:45"
     },
     {
         "sector": "黃金與商品避險",
@@ -239,16 +239,16 @@
         "name": "",
         "flow": "N/A",
         "vol": "N/A",
-        "price": 3646.7,
+        "price": 3611.4,
         "lego": [
-            "gray",
             "gray",
             "blue",
             "gray",
+            "gray",
             "gray"
         ],
-        "pattern": "🦴 骨頭洗盤",
-        "change": "0.78%",
-        "update": "2026-12-25 15:00"
+        "pattern": "觀察中",
+        "change": "-0.97%",
+        "update": "2026-12-28 07:45"
     }
 ]
